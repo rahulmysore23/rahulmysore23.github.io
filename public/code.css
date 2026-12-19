@@ -1,3 +1,11 @@
+[data-theme=latte] .hljs-comment,[data-theme=latte] .hljs-quote{color:#66697c;font-style:italic}
+[data-theme=latte] .hljs-keyword,[data-theme=latte] .hljs-selector-tag,[data-theme=latte] .hljs-meta{color:#7022bc}
+[data-theme=latte] .hljs-string,[data-theme=latte] .hljs-regexp,[data-theme=latte] .hljs-addition{color:#236832}
+[data-theme=latte] .hljs-number,[data-theme=latte] .hljs-literal,[data-theme=latte] .hljs-variable{color:#99400c}
+[data-theme=latte] .hljs-type,[data-theme=latte] .hljs-built_in,[data-theme=latte] .hljs-attr{color:#845500}
+[data-theme=latte] .hljs-title,[data-theme=latte] .hljs-function{color:#1556bb}
+[data-theme=latte] .hljs-tag,[data-theme=latte] .hljs-name,[data-theme=latte] .hljs-deletion{color:#b42148}
+[data-theme=latte] .hljs-operator,[data-theme=latte] .hljs-symbol{color:#106566}
 .hljs-comment,.hljs-quote{color:#9399b2;font-style:italic}
 .hljs-keyword,.hljs-selector-tag,.hljs-meta{color:#cba6f7}
 .hljs-string,.hljs-regexp,.hljs-addition{color:#a6e3a1}

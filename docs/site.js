@@ -285,7 +285,7 @@ function setupWave(root){
     }
     ctx.textAlign='center'
     ctx.font='14px Jet,monospace'
-    ctx.fillStyle='#cdd6f4'
+    ctx.fillStyle=noteColor
     for(const pulse of pulses){
       const t=age(pulse)
       ctx.globalAlpha=1-t
@@ -293,15 +293,21 @@ function setupWave(root){
     }
     if(!paused||pulses.length)request()
   }
-  new ResizeObserver(()=>{
+  let noteColor
+  function resizeWave(){
     width=surface.clientWidth;height=surface.clientHeight
     const ratio=Math.min(2,devicePixelRatio)
     canvas.width=width*ratio;canvas.height=height*ratio
     ctx.scale(ratio,ratio)
     gradient=ctx.createLinearGradient(0,0,width,0)
-    ;['#89dceb','#89b4fa','#cba6f7','#f5c2e7','#fab387'].forEach((color,i)=>gradient.addColorStop(i/4,color))
+    const light=document.documentElement.dataset.theme==='latte'
+    noteColor=light?'#36394f':'#cdd6f4'
+    const colors=light?['#087e8b','#1556bb','#7022bc','#bc3687','#99400c']:['#89dceb','#89b4fa','#cba6f7','#f5c2e7','#fab387']
+    colors.forEach((color,i)=>gradient.addColorStop(i/4,color))
     request()
-  }).observe(surface)
+  }
+  new ResizeObserver(resizeWave).observe(surface)
+  window.addEventListener("themechange",resizeWave)
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;request()}).observe(surface)
   toggle(paused)
 }

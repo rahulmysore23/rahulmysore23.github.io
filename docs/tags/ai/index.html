@@ -4,6 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1e1e2e">
+<script>
+(() => {
+  const root = document.documentElement
+  const key = 'rwxrahul.theme'
+  function apply(light) {
+    root.dataset.theme = light ? 'latte' : 'mocha'
+    document.querySelector('meta[name="theme-color"]').content = light ? '#eff1f5' : '#1e1e2e'
+    const button = document.getElementById('theme-toggle')
+    if (button) {
+      button.title = light ? 'Switch to dark mode' : 'Switch to light mode'
+      button.setAttribute('aria-label', button.title)
+      window.dispatchEvent(new Event('themechange'))
+    }
+  }
+  function restore() {
+    try { apply(localStorage.getItem(key) === 'latte') } catch { apply(false) }
+  }
+  restore()
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(root.dataset.theme === 'latte')
+    document.getElementById('theme-toggle').onclick = () => {
+      apply(root.dataset.theme !== 'latte')
+      try { localStorage.setItem(key, root.dataset.theme) } catch {}
+    }
+  })
+  window.addEventListener('storage', e => { if (!e.key || e.key === key) restore() })
+  window.addEventListener('pageshow', e => { if (e.persisted) restore() })
+})()
+</script>
 <title>#AI · rwxrahul</title>
 <link rel="canonical" href="https://rahulmysore23.github.io/tags/ai/">
 <meta name="description" content="#AI · Writing and projects by Rahul Mysore.">
@@ -26,6 +55,10 @@
 <header><div class="wrap">
 <a class="logo" href="/"><b>&gt;_</b> rwxrahul</a>
 <nav aria-label="Main" id="navigation"><a href="/blogs/" >Blog</a><a href="/projects/" >Projects</a><a href="/music/" >Music</a><a href="/now/" >Now</a></nav>
+<button id="theme-toggle" type="button" aria-label="Switch to light mode">
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
 <button aria-keyshortcuts="Control+k Meta+k /" title="Search (Ctrl+K or /)" id="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span class="sr-only">Search site and commands </span><kbd>Ctrl K</kbd></button>
 <button id="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button>
 </div></header>
