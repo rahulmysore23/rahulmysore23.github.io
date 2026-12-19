@@ -1,10 +1,10 @@
 ---
 title: "Midwest Block-a-Thon"
 date: 2025-04-02T16:24:29-05:00
-draft: false
 categories: ["hackathon"]
 tags: ["tech", "Blockchain", "Next.js", "Metamask", "Pinata"]
 ---
+
 
 ## The Idea Confusion
 

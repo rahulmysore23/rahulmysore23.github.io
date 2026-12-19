@@ -1,10 +1,10 @@
 ---
 title: "Neovim AI Tools"
 date: 2026-02-03T22:31:23-05:00
-draft: false
 categories: ["setup"]
 tags: ["tech", "linux", "AI", "nvim", "vim", "neovim", "windsurf", "opencode"]
 ---
+
 
 Most developers today use AI tools to boost productivity and move faster while coding. New models and tools are being released almost every day, and we now have full-fledged AI-powered IDEs that try to handle everything for you.
 
@@ -30,7 +30,7 @@ I’ve tried quite a few. Some worked well, some didn’t, and some were more tr
 * **[claudecode.nvim](https://github.com/coder/claudecode.nvim)**
   I use this because my current employer provides a Claude subscription. It opens a chat window inside Neovim, has solid keybindings, and overall feels very polished. In my experience, Claude is still one of the best models for coding tasks.
 
-* **[opencode.nvim](https://github.com/nickjvandyke/opencode.nvi)**
+* **[opencode.nvim](https://github.com/nickjvandyke/opencode.nvim)**
   I use this as an alternative to Claude Code. It’s free and open source, comes with a free model, and also lets you configure API keys for other providers. Right now I’m experimenting with **Gemini**—it’s not amazing, but it’s cheap, and I don’t really want to use DeepSeek.
 
 * **[wtf.nvim](https://github.com/piersolenski/wtf.nvim)**

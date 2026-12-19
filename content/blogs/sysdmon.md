@@ -1,10 +1,10 @@
 ---
 title: "Building a TUI for Managing Systemd Services: A Fun Side Project"
 date: 2025-02-04T01:06:28-06:00
-draft: false
 categories: ["side-project"]
 tags: ["tech", "linux", "Go", "systemd", "TUI"]
 ---
+
 
 A few months ago, I found myself constantly juggling multiple custom services at work. These services were binaries written in Go, designed for data observability purposes. While they were efficient at their job, managing them was a bit of a hassle. I often had to check their status, restart them, or stop them entirely using the `systemctl` command. Typing `systemctl status <service>` over and over again started to feel tedious. Sure, I could have created aliases, but I wanted something more interactive—a **TUI (Terminal User Interface)** that would make the process smoother and more enjoyable.
 

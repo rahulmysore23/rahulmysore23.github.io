@@ -1,12 +1,12 @@
 ---
 title: "My Presence on the Internet"
 date: 2023-08-13T11:28:33+05:30
-draft: false
 categories: ["AboutMe"]
 tags: ["non-tech"]
 ---
 
-Back in the early days of my bachelor's degree, a friend of mine started a technical blog called [The Code Note](http://thecodenote.com). I thought it was the coolest thing ever. Inspired, I decided to start my own blog. I spent days brainstorming a name (which, honestly, I can’t even remember now) and finally launched it. It was your typical "how to solve LeetCode problems" blog. Yeah, I know—there are already millions of those out there. But hey, it got me started.
+
+Back in the early days of my bachelor's degree, a friend of mine started a technical blog called The Code Note. I thought it was the coolest thing ever. Inspired, I decided to start my own blog. I spent days brainstorming a name (which, honestly, I can’t even remember now) and finally launched it. It was your typical "how to solve LeetCode problems" blog. Yeah, I know—there are already millions of those out there. But hey, it got me started.
 
 I posted a couple of times, following the same old formula: problem statement, solution, and code. While it was a good exercise, it didn’t really excite me. At the time, I had very little real-world experience, and the blog felt more like a checklist item than a passion project. After landing my first job as a software engineer, I eventually deleted the blog. It just didn’t feel like "me."
 

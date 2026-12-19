@@ -1,10 +1,10 @@
 ---
 title: "Startup Interview and Defunct Process"
 date: 2025-02-07T01:23:26-06:00
-draft: false 
 categories: ["interview"]
 tags: ["tech", "linux", "Go", "CLI", "defunct", "concurrency"]
 ---
+
 
 Alright, folks, gather 'round. Let me tell you the story of my interview with a blockchain company (which shall remain nameless, because, well, NDAs are a thing). It was Round 1, and the focus was on OS/System Programming. The interview was scheduled for 1 hour and 30 minutes, and I was told to have a Linux environment ready. Sounds simple enough, right? Wrong. This is where the adventure begins.
 
@@ -43,8 +43,6 @@ import (
 )
 
 func main() {
- fmt.Println("InfStones, interview 1 - Forever")
-
  // Parse command line arg
  numbPtr := flag.Int("numb", 42, "an int")
  flag.Parse()
@@ -91,11 +89,8 @@ import (
 )
 
 const FOREVER_PROGRAM = "forever"
-const FOREVER_PROGRAM_PATH = "/home/rmysore/interviews/infstones/forever/"
 
 func main() {
- fmt.Println("InfStones, interview 1 - Monitor")
-
  initMap := make(map[int]string)
  init := false
 

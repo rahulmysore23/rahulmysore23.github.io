@@ -1,10 +1,10 @@
 ---
 title: "Fixing Audio Static and Hiss on Headless Debian"
 date: 2026-04-12T00:00:00-05:00
-draft: false
 categories: ["linux"]
 tags: ["tech", "linux", "debian", "audio", "alsa", "pulseaudio"]
 ---
+
 
 I recently noticed some annoying static and hissing sounds coming from my speakers when the system was idle. It would stop when audio was playing, but come right back after. After some digging, I found the culprit — Debian's aggressive power saving on the audio card.
 

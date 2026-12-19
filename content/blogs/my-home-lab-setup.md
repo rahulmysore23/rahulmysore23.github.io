@@ -1,10 +1,10 @@
 ---
 title: "My Home Lab Setup"
 date: 2026-04-08T00:00:00-05:00
-draft: false
 categories: ["home-lab"]
 tags: ["tech", "linux", "homelab", "k8s", "docker", "debian"]
 ---
+
 
 I finally decided to set up a home lab. After some research, I went with an **HP EliteDesk 800 G6** with these specs:
 

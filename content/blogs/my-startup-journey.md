@@ -1,16 +1,14 @@
----  
-
+---
 title: "My Startup Journey: From Corporate Comfort to Chaos and Growth"  
 date: 2024-05-01T19:43:46-04:00  
-draft: false  
 categories: ["Career", "Startups"]  
-tags: ["Software Engineering", "Risk-taking", "Failure", "Lessons Learned"]  
-
----  
+tags: ["Software Engineering", "Risk-taking", "Failure", "Lessons Learned"]
+---
+  
 
 ### **The Safe Path: Leetcode, Internships, and Corporate Life**  
 
-In the summer of 2018, just before my final year of B.Tech, my friends and I were deep in the Leetcode grind. We lived on HackerRank, battled on Codeforces, and even dabbled in CodeChef contests. All that effort paid off—I landed an internship at **OpenText**, a giant in the CRM and OCR space. (Spoiler: Leetcode *does* work, at least for getting your foot in the door. I hate doing leetcode now, more in another post)  
+In the summer of 2018, just before my final year of B.Tech, my friends and I were deep in the Leetcode grind. We lived on HackerRank, battled on Codeforces, and even dabbled in CodeChef contests. All that effort paid off—I landed a software engineering internship. (Spoiler: Leetcode *does* work, at least for getting your foot in the door. I hate doing leetcode now, more in another post)  
 
 Three months later, I had a full-time offer in hand—**before I’d even graduated**. A stable job at a global tech company, complete with great benefits, zero stress, and a predictable 9-5 routine. My family was thrilled. By all traditional measures, I’d "made it."  
 

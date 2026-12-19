@@ -1,10 +1,10 @@
 ---
 title: "Code Music with Sonic Pi"
 date: 2024-01-13T00:37:34-06:00
-draft: false
 categories: ["art-of-code"]
 tags: ["tech", "music", "sonic-pi", "youtube", "ruby"]
 ---
+
 
 It was just another day, and I found myself surfing YouTube, as one does. That's when I stumbled upon a video titled "The Art of Code" by Dylan Beattie. Little did I know that this video would become one of the most inspiring pieces of content I've ever watched about programming. The video, which is an hour long, held my attention from start to finish. It was a deep dive into the creative and artistic side of coding, something that resonated deeply with me.
 
@@ -135,7 +135,7 @@ For now, I'm just happy to have discovered Sonic Pi and the endless possibilitie
 
 And if you want to hear the song I made, you can find it here:
 
-{{< soundcloud  814787929>}}
+<iframe loading="lazy" title="SoundCloud track" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/814787929"></iframe>
 
 To learn more about Sonic Pi, visit their official website: [Sonic Pi](https://sonic-pi.net/).
 

@@ -1,11 +1,10 @@
 ---
 title: "Dank Material Shell, Niri and Custom Plugin"
 date: 2026-02-26T19:58:16-05:00
-draft: true
-draft: false
 categories: ["side-project", "setup"]
 tags: ["tech", "linux", "Go", "niri", "dms", "quick-shell", "wm"]
 ---
+
 
 # Quick shells
 

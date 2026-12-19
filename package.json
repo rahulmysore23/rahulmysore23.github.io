@@ -1,0 +1,25 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && python3 serve.py",
+    "prebuild": "python3 sync.py",
+    "pages": "npm run build && node pages.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "highlight.js": "^11.13.0",
+    "js-yaml": "^5.6.1",
+    "markdown-it": "^15.1.1",
+    "sharp": "^0.35.6"
+  },
+  "private": true,
+  "devDependencies": {
+    "axe-core": "^4.14.1"
+  }
+}

@@ -1,10 +1,10 @@
 ---
 title: "My Linux Journey: From Ubuntu to Hyprland, Vim to Tiling Window Managers, and Everything In Between"
 date: 2025-01-30T16:12:25-06:00
-draft: false
 categories: ["setup"]
 tags: ["tech", "linux", "window-managers", "i3", "hyprland", "vim", "neovim"]
 ---
+
 
 If you’ve ever fallen down the rabbit hole of Linux, you know how addictive it can be. For me, it all started back in 2016. I was a curious kid with a laptop that barely ran Windows, and I stumbled upon Ubuntu. Little did I know, that first installation would spark a lifelong passion for tinkering, customizing, and optimizing my workflow.  
 

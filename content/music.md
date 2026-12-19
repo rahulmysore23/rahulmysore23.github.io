@@ -1,40 +1,32 @@
 ---
 title: "Music and Me"
-showDate: false
-showReadingTime: false
-showBreadCrumbs: false
-showAuthor: true
-sharingLinks: false
-showWordCount : false
-draft: false
-layout: "page"
-description: "My journey with music"
 ---
 
-Post coming soon, Till then enjoy few of my covers on YouTube. Checkout my channel for more amature covers.
 
-Also, I have a couple of SoundCloud links. Made those with a friend of mine 5-6 years ago.
+Here are a few of my covers. You can find more on [my YouTube channel](https://www.youtube.com/@rahulmysore23).
+
+I’ve also included two tracks I made with a friend on SoundCloud.
 
 Cheers!
 
 ## YouTube Videos
 
-{{< youtube L8zIcmq7JBg >}}
+<iframe loading="lazy" title="YouTube cover" src="https://www.youtube-nocookie.com/embed/L8zIcmq7JBg" allowfullscreen></iframe>
 
 ---
 
-{{< youtube 3vsIfpn4_WY >}}
+<iframe loading="lazy" title="YouTube cover" src="https://www.youtube-nocookie.com/embed/3vsIfpn4_WY" allowfullscreen></iframe>
 
 ---
 
-{{< youtube _kxUEP23kdE >}}
+<iframe loading="lazy" title="YouTube cover" src="https://www.youtube-nocookie.com/embed/_kxUEP23kdE" allowfullscreen></iframe>
 
 ---
 
 ## SoundCloud Tracks
 
-{{< soundcloud  564906204>}}
+<iframe loading="lazy" title="SoundCloud track" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/564906204"></iframe>
 
 ---
 
-{{< soundcloud  615150819>}}
+<iframe loading="lazy" title="SoundCloud track" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/615150819"></iframe>

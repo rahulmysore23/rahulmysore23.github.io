@@ -1,1 +1,7 @@
-public/
+node_modules/
+dist/
+.asset-cache/
+
+__pycache__/
+.env*
+node_modules

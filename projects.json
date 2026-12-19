@@ -1,0 +1,106 @@
+[
+  {
+    "name": "sysdmon",
+    "links": {
+      "Blog": "/blogs/sysdmon/",
+      "GitHub": "https://github.com/rahulmysore23/sysdmon"
+    },
+    "category": "Tools",
+    "description": "Check, start, and stop systemd services without retyping systemctl commands.",
+    "screen": "/images/sysdmon.jpg",
+    "art": "terminal",
+    "stack": "Go · tview"
+  },
+  {
+    "name": "Block-A-Tick",
+    "links": {
+      "Devpost": "https://devpost.com/software/block-a-tick",
+      "GitHub": "https://github.com/rahulmysore23/bloc-a-tic",
+      "Story": "/blogs/midwest-block-a-thon/"
+    },
+    "category": "Web",
+    "description": "An event ticketing app that issues a unique NFT for each ticket.",
+    "screen": "/images/projects/block-a-tick.png",
+    "art": "ticket",
+    "stack": "Blockchain · NFT",
+    "award": "1st place · Midwest Block-a-Thon"
+  },
+  {
+    "name": "D-Chat",
+    "links": {
+      "GitHub": "https://github.com/rahulmysore23/D-Chat",
+      "Story": "/blogs/hackmidwest/"
+    },
+    "category": "Web",
+    "description": "A chatbot that answers questions about USDA data using Amazon Bedrock.",
+    "screen": "/images/dchat_demo.jpeg",
+    "art": "chat",
+    "stack": "AWS Bedrock · RAG",
+    "award": "Challenge winner · HackMidwest"
+  },
+  {
+    "name": "Nine Men’s Morris",
+    "links": {
+      "GitHub": "https://github.com/rahulmysore23/cs-5551/tree/main/teamProject"
+    },
+    "category": "Games",
+    "description": "Play against a friend or the computer, then replay a recorded match.",
+    "screen": "/images/projects/9men_full.png",
+    "art": "board",
+    "stack": "Board game · AI"
+  },
+  {
+    "name": "Wizard",
+    "links": {
+      "View diagram": "/images/projects/wizard_json.png"
+    },
+    "category": "Tools",
+    "description": "A lightweight alternative to Ansible that reads automation tasks from JSON.",
+    "screen": "/images/projects/wizard_json.png",
+    "art": "workflow",
+    "stack": "JSON · Automation"
+  },
+  {
+    "name": "KC Justice Initiative",
+    "links": {
+      "Demo": "https://kcjusticeinitiative.org/"
+    },
+    "category": "Web",
+    "description": "I built and deployed the frontend, backend, and database for this graduate research project.",
+    "screen": "/images/projects/kcri_website.png",
+    "art": "map",
+    "stack": "Web · Research"
+  },
+  {
+    "name": "No Game No Scrape",
+    "links": {
+      "GitHub": "https://github.com/rahulmysore23/No-Game-No-Scrape"
+    },
+    "category": "Tools",
+    "description": "A Python and Selenium scraper for collecting data from websites.",
+    "screen": "/images/projects/no_scrape.png",
+    "art": "web",
+    "stack": "Python · Selenium"
+  },
+  {
+    "name": "Job Quip",
+    "links": {},
+    "category": "Web",
+    "description": "An AI assistant that reads emails and tracks job applications and follow-ups.",
+    "screen": "/images/projects/job_quip.png",
+    "art": "inbox",
+    "stack": "Email · AI",
+    "award": "In progress"
+  },
+  {
+    "name": "Flappy Bird",
+    "links": {
+      "GitHub": "https://github.com/rahulmysore23/Flappy-Bird"
+    },
+    "category": "Games",
+    "description": "A command-line version of the side-scrolling game, written in C#.",
+    "screen": "/images/projects/flappy_bird.png",
+    "art": "pixel",
+    "stack": "C# · CLI"
+  }
+]
