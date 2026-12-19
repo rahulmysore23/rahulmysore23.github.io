@@ -1,0 +1,35 @@
+name: Daily watch lists
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-watch-lists
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load last successful feeds
+        run: |
+          if git ls-remote --exit-code --heads origin media-cache; then
+            git fetch --depth=1 origin media-cache
+            git worktree add --detach cache FETCH_HEAD
+          else
+            git worktree add --orphan -b media-cache cache
+          fi
+      - name: Fetch public watch lists
+        run: python3 refresh.py
+      - name: Save successful feeds
+        if: always() && hashFiles('cache/*.json') != ''
+        working-directory: cache
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '*.json'
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh watch lists"
+            git push origin HEAD:refs/heads/media-cache
+          fi

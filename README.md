@@ -36,4 +36,4 @@ To test locally with Docker, run `docker build -t rwxrahul .` and `docker run --
 
 ## GitHub Pages
 
-Run `npm run pages` and commit the refreshed docs/ directory with your edits. This preserves the existing CNAME. GitHub Pages serves dated snapshots of the two feeds. For live polling, run the Python service with dist/ instead.
+Run `npm run pages` and commit the refreshed docs/ directory with your edits. This preserves the existing CNAME. The Daily watch lists workflow checks both feeds at 06:17 UTC every day and updates the media-cache branch. Pages reads those JSON files and falls back to the last built lists if unavailable. To refresh on demand, run the workflow from Actions. For live polling, run the Python service with dist/ instead.

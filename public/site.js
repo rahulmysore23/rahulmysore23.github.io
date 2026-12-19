@@ -126,7 +126,8 @@ for(const [id,endpoint] of [['anime','anime'],['films','movies']]){
   if(!section)continue
   const list=section.querySelector('.posters')
   const stamp=section.querySelector('.stamp')
-  if(globalThis.staticSnapshot)continue
+  const daily=globalThis.dailyLists
+  const feedUrl=daily ? 'https://raw.githubusercontent.com/rahulmysore23/rahulmysore23.github.io/media-cache/'+endpoint+'.json' : new URL('api/'+endpoint,siteRoot)
   let last='',busy=false,checked=stamp.textContent
   const element=(tag,text)=>{
     const el=document.createElement(tag)
@@ -161,7 +162,7 @@ for(const [id,endpoint] of [['anime','anime'],['films','movies']]){
     if(busy || document.hidden)return
     busy=true
     try{
-      const response=await fetch(new URL('api/'+endpoint,siteRoot),{cache:'no-store',signal:AbortSignal.timeout(15000)})
+      const response=await fetch(feedUrl,{cache:'no-store',signal:AbortSignal.timeout(15000)})
       if(!response.ok)throw Error()
       const data=await response.json()
       if(data.stale||!data.checked)throw Error()
@@ -171,13 +172,18 @@ for(const [id,endpoint] of [['anime','anime'],['films','movies']]){
         if(!data.items.length)list.append(element('p','Nothing on my list right now.'))
         last=key
       }
+      if(daily){
+        checked='Checked '+new Date(data.checked).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})
+        stamp.textContent=checked+' · Updates daily'
+        return
+      }
       checked='Checked '+new Date(data.checked).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})
       stamp.textContent=checked+' · Refreshes every minute'
-    }catch{stamp.textContent=checked+' · Live updates unavailable. Showing saved data.'}
+    }catch{stamp.textContent=checked+' · Showing saved data.'}
     finally{busy=false}
   }
   refresh()
-  setInterval(refresh,60000)
+  setInterval(refresh,daily?3600000:60000)
   document.addEventListener('visibilitychange',refresh)
 }
 
