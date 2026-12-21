@@ -1,16 +1,9 @@
 {
   "items": [
     {
-      "title": "Ao Ashi Season 2",
-      "url": "https://myanimelist.net/anime/61603",
-      "watched": 5,
-      "total": 12,
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1295/158726.jpg?s=b0e3710a8033c2ec7b3f6c8a4076fa91"
-    },
-    {
       "title": "Black Clover 2nd Season",
       "url": "https://myanimelist.net/anime/61967",
-      "watched": 6,
+      "watched": 12,
       "total": 0,
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1857/160133.jpg?s=77bb36327760fdf8aab37577b17a58a3"
     },
@@ -29,5 +22,5 @@
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1689/94850.jpg?s=88700039b69ad2c0d0e3640eaa9be370"
     }
   ],
-  "checked": "2026-12-20T12:21:25.806426+00:00"
+  "checked": "2026-12-21T15:27:28.280834+00:00"
 }
