@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Ratatouille",
+      "url": "https://letterboxd.com/rahulmysore23/film/ratatouille/",
+      "watched": "2026-12-23",
+      "rating": "5.0",
+      "image": "https://a.ltrbxd.com/resized/sm/upload/n8/rl/pc/se/jEiEU8viSb8CIIHcfprVr2V6XDz-0-600-0-900-crop.jpg?v=25e13045f0"
+    },
+    {
       "title": "Clayface",
       "url": "https://letterboxd.com/rahulmysore23/film/clayface/",
       "watched": "2026-12-21",
@@ -20,14 +27,7 @@
       "watched": "2026-12-09",
       "rating": "4.0",
       "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/2/7/1037627-bring-her-back-0-600-0-900-crop.jpg?v=defe1dae77"
-    },
-    {
-      "title": "The Witch",
-      "url": "https://letterboxd.com/rahulmysore23/film/the-witch-2015/",
-      "watched": "2026-12-06",
-      "rating": null,
-      "image": "https://a.ltrbxd.com/resized/sm/upload/y2/i8/9s/h1/tNr2KYytArZNSh0K8PUcHU3JnX4-0-600-0-900-crop.jpg?v=45f739a242"
     }
   ],
-  "checked": "2026-12-23T13:52:00.931048+00:00"
+  "checked": "2026-12-24T13:55:53.908507+00:00"
 }
