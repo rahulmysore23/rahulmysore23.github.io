@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Vrushakarma",
+      "url": "https://letterboxd.com/rahulmysore23/film/vrushakarma/",
+      "watched": "2026-12-27",
+      "rating": "1.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/1/2/7/9/7/7/2/1279772-vrushakarma-0-600-0-900-crop.jpg?v=be3bd9672c"
+    },
+    {
       "title": "Hail Mary",
       "url": "https://letterboxd.com/rahulmysore23/film/hail-mary-2026/",
       "watched": "2026-12-24",
@@ -20,14 +27,7 @@
       "watched": "2026-12-23",
       "rating": "5.0",
       "image": "https://a.ltrbxd.com/resized/sm/upload/n8/rl/pc/se/jEiEU8viSb8CIIHcfprVr2V6XDz-0-600-0-900-crop.jpg?v=25e13045f0"
-    },
-    {
-      "title": "Clayface",
-      "url": "https://letterboxd.com/rahulmysore23/film/clayface/",
-      "watched": "2026-12-21",
-      "rating": "3.5",
-      "image": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5"
     }
   ],
-  "checked": "2026-12-27T13:21:23.707413+00:00"
+  "checked": "2026-12-28T16:42:59.837003+00:00"
 }
