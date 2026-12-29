@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "The Green Knight",
+      "url": "https://letterboxd.com/rahulmysore23/film/the-green-knight/",
+      "watched": "2026-12-28",
+      "rating": "3.5",
+      "image": "https://a.ltrbxd.com/resized/film-poster/4/8/8/3/9/9/488399-the-green-knight-0-600-0-900-crop.jpg?v=874a267b92"
+    },
+    {
       "title": "Vrushakarma",
       "url": "https://letterboxd.com/rahulmysore23/film/vrushakarma/",
       "watched": "2026-12-27",
@@ -20,14 +27,7 @@
       "watched": "2026-12-24",
       "rating": "3.5",
       "image": "https://a.ltrbxd.com/resized/film-poster/1/8/0/9/8/2/180982-the-intern-0-600-0-900-crop.jpg?v=305de9a810"
-    },
-    {
-      "title": "Ratatouille",
-      "url": "https://letterboxd.com/rahulmysore23/film/ratatouille/",
-      "watched": "2026-12-23",
-      "rating": "5.0",
-      "image": "https://a.ltrbxd.com/resized/sm/upload/n8/rl/pc/se/jEiEU8viSb8CIIHcfprVr2V6XDz-0-600-0-900-crop.jpg?v=25e13045f0"
     }
   ],
-  "checked": "2026-12-28T16:42:59.837003+00:00"
+  "checked": "2026-12-29T15:03:30.159762+00:00"
 }
